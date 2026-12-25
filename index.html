@@ -1,370 +1,656 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nnamdi Monwe · Silicon validation and bring-up platform lead</title>
-  <meta name="description" content="Nnamdi Monwe takes silicon from first power-up to unattended characterization. Senior software engineer and team lead: chip bring-up, validation platforms, structural test and lab automation.">
-  <meta name="theme-color" content="#0a0b0d">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Nnamdi Monwe · Silicon validation and bring-up platform lead">
-  <meta property="og:description" content="From first power-up to unattended characterization. Chip bring-up, validation platforms, structural test and lab automation.">
-  <meta property="og:url" content="https://mr-monwe.github.io/">
-  <meta property="og:image" content="https://mr-monwe.github.io/media/og.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Nnamdi's Portfolio</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.svg" rel="icon">
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DXQL2C1ZCM"></script>
   <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-      } catch (e) {}
-    })();
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-DXQL2C1ZCM');
   </script>
+
 </head>
+
 <body>
-  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav" id="top">
-    <div class="wrap nav__in">
-      <a class="brand" href="#top" aria-label="Nnamdi Monwe, home">
-        <span class="brand__mark" aria-hidden="true">NM</span>
-        <span class="brand__name">Nnamdi Monwe</span>
-      </a>
-      <nav class="nav__links" aria-label="Sections">
-        <a href="#platform">Platform</a>
-        <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#roots">Roots</a>
-        <a href="#contact">Contact</a>
+  <!-- ======= Header ======= -->
+  <header id="header">
+    <div class="container">
+      <h1><a href="index.html">Nnamdi Monwe</a></h1>
+      <h2>I'm passionate about building things with <span>Software</span> and <span>Hardware</span>.</h2>
+      <nav id="navbar" class="navbar">
+        <ul>
+          <li><a class="nav-link active" href="#header">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#resume">Resume</a></li>
+          <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
       </nav>
-      <button class="theme" id="theme" type="button" aria-label="Switch colour theme">
-        <span class="theme__dot" aria-hidden="true"></span>
-        <span class="theme__label" id="themeLabel">Dark</span>
-      </button>
+      <div class="social-links">
+        <a href="https://github.com/Mr-Monwe" class="linkedin" target="blank"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/nnamdimonwe" class="linkedin" target="blank"><i
+            class="bi bi-linkedin"></i></a>
+        <!-- <a href="https://mr-monwe.github.io/Mr-Mowe.github.io/index.html" class="linkedin" target="blank"><i class="bi bi-google"></i></a> -->
+      </div>
     </div>
-  </header>
+  </header><!-- End Header -->
 
-  <main id="main">
+  <!-- ======= About Section ======= -->
+  <section id="about" class="about">
 
-    <!-- ============ HERO ============ -->
-    <section class="hero">
-      <div class="wrap hero__top">
-        <p class="eyebrow"><span class="led" aria-hidden="true"></span>Silicon validation · Bring-up platforms · Lab automation</p>
-        <h1>I take silicon from first power-up to <em>unattended characterization.</em></h1>
+    <!-- ======= About Me ======= -->
+    <div class="about-me container">
+
+      <div class="section-title">
+        <h2>About</h2>
+        <p>Learn more about me</p>
       </div>
 
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <p class="lede">I'm Nnamdi Monwe, senior software engineer and team lead at Avicena, an optical-interconnect startup. I architect the bring-up and validation platform behind every new chip revision, and I hired and lead the four-person team that runs it.</p>
-          <div class="cta">
-            <a class="btn btn--solid" href="#work">See the work <span aria-hidden="true">↓</span></a>
-            <a class="btn" href="https://www.linkedin.com/in/nnamdimonwe" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
-            <a class="btn" href="https://github.com/Mr-Monwe" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-          <dl class="facts">
-            <div><dt>Now</dt><dd>Senior Software Engineer &amp; Team Lead</dd></div>
-            <div><dt>Focus</dt><dd>Chip bring-up, validation, structural test</dd></div>
-            <div><dt>Before</dt><dd>Warehouse robots, lidar, autonomous rovers</dd></div>
-            <div><dt>Based</dt><dd>San Francisco Bay Area</dd></div>
-          </dl>
+      <div class="row">
+        <div class="col-lg-4" data-aos="fade-right">
+          <img src="assets/img/me.png" class="img-fluid" alt="">
         </div>
-
-        <figure class="scope" aria-label="Animated illustration: a simulated eye diagram, the plot used to judge the health of a high-speed link">
-          <div class="scope__bar">
-            <span class="scope__title"><span class="led led--ok" aria-hidden="true"></span>Eye diagram</span>
-            <span class="scope__meta">simulated in your browser</span>
-          </div>
-          <div class="scope__screen">
-            <canvas id="eye" width="1120" height="640"></canvas>
-            <svg class="scope__mask" viewBox="0 0 1120 640" preserveAspectRatio="none" aria-hidden="true">
-              <polygon points="452,320 512,268 608,268 668,320 608,372 512,372" />
-              <text x="560" y="325" text-anchor="middle">MASK</text>
-            </svg>
-            <span class="tick tick--tl" aria-hidden="true"></span><span class="tick tick--tr" aria-hidden="true"></span>
-            <span class="tick tick--bl" aria-hidden="true"></span><span class="tick tick--br" aria-hidden="true"></span>
-          </div>
-          <ol class="bootlog" id="bootlog" aria-hidden="true">
-            <li><span>power-up</span><b>safe sequence ok</b></li>
-            <li><span>scan chain</span><b>pass</b></li>
-            <li><span>link</span><b>up</b></li>
-            <li><span>campaign</span><b>running unattended</b></li>
-          </ol>
-        </figure>
-      </div>
-
-      <div class="wrap">
-        <dl class="stats">
-          <div><dt>Chip families brought up</dt><dd data-count="2">2</dd></div>
-          <div><dt>Silicon revisions</dt><dd data-count="4">4</dd></div>
-          <div><dt>Engineers hired and led</dt><dd data-count="4">4</dd></div>
-          <div><dt>Contractors directed, done 2 weeks early</dt><dd data-count="5">5</dd></div>
-          <div><dt>Engineers on the debug tool</dt><dd data-count="12" data-prefix="~">~12</dd></div>
-          <div><dt>Robots kept online at Vimaan</dt><dd data-count="120">120</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- ============ PLATFORM ============ -->
-    <section class="sec" id="platform">
-      <div class="wrap">
-        <header class="sec__head reveal">
-          <p class="kicker"><span>01</span> The platform</p>
-          <h2>One stack, from a Python import down to the pad.</h2>
-          <p class="sec__sub">Before it, bring-up meant a single-threaded Python script talking to a serial dongle. Now every bring-up, characterization and debug tool in the company runs through the same four layers. Select a layer.</p>
-        </header>
-
-        <div class="stackgrid reveal">
-          <div class="stack" role="tablist" aria-label="Platform layers" aria-orientation="vertical">
-            <button class="layer is-on" role="tab" aria-selected="true" aria-controls="layerPanel" id="tab-tools" data-layer="tools" type="button">
-              <span class="layer__n">L4</span>
-              <span class="layer__t">Tools</span>
-              <span class="layer__s">Bring-up · characterization · debug</span>
-            </button>
-            <div class="link" aria-hidden="true"><i></i><span>import</span></div>
-            <button class="layer" role="tab" aria-selected="false" aria-controls="layerPanel" id="tab-lib" data-layer="lib" type="button" tabindex="-1">
-              <span class="layer__n">L3</span>
-              <span class="layer__t">Hardware-manager library</span>
-              <span class="layer__s">Installable Python API</span>
-            </button>
-            <div class="link" aria-hidden="true"><i></i><span>USB</span></div>
-            <button class="layer" role="tab" aria-selected="false" aria-controls="layerPanel" id="tab-board" data-layer="board" type="button" tabindex="-1">
-              <span class="layer__n">L2</span>
-              <span class="layer__t">Controller board</span>
-              <span class="layer__s">Custom PCB · dual-core ARM · FreeRTOS</span>
-            </button>
-            <div class="link" aria-hidden="true"><i></i><span>SPI · I2C · GPIO scan</span></div>
-            <button class="layer layer--chip" role="tab" aria-selected="false" aria-controls="layerPanel" id="tab-chip" data-layer="chip" type="button" tabindex="-1">
-              <span class="layer__n">L1</span>
-              <span class="layer__t">Silicon</span>
-              <span class="layer__s">2 chip families · 4 revisions</span>
-            </button>
-          </div>
-
-          <div class="panel" id="layerPanel" role="tabpanel" aria-live="polite" aria-labelledby="tab-tools">
-            <p class="panel__k" id="panelK">L4 · Tools</p>
-            <h3 id="panelT">Every tool starts with the hardware already solved.</h3>
-            <p id="panelP">Bring-up scripts, characterization runs and debug utilities all import the same library, so nobody re-solves how to talk to the chip. That includes the chip-debug tool about 12 engineers on other teams now use instead of their own scripts and spreadsheets.</p>
-            <ul class="chips" id="panelC"><li>Bring-up</li><li>Characterization</li><li>Debug</li><li>Live dashboard</li></ul>
-            <p class="replaced"><span>Replaced</span> a single-threaded Python script over a serial dongle.</p>
-          </div>
+        <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
+          <h3>Aspiring Software Engineer</h3>
+          <p class="font-italic">
+            I'm Nnamdi, a Computer Science major with an insatiable drive for building and engineering things.
+          </p>
+          <p>
+            I am a huge robotics nerd who likes to tinker with electronics and program stuff.
+          </p>
+          <p>Through my time in college
+            I have
+            founded and managed the University's robotics club, partaken in undergraduate research, and helped grad
+            students work on various software/hardware related issues.</p>
+          <p>I hope to be able to contribute and gain new
+            perspectives when tackling different challenges in the future.</p>
+          <p>I am currently partaking in my Junior year of my BSc in Computer Science and seeking an internship
+            opportunity.</p>
+          <p>Thank you for stopping by!</p>
         </div>
       </div>
-    </section>
+    </div><!-- End About Me -->
 
-    <!-- ============ WORK ============ -->
-    <section class="sec sec--alt" id="work">
-      <div class="wrap">
-        <header class="sec__head reveal">
-          <p class="kicker"><span>02</span> Selected work</p>
-          <h2>What changed because I was there.</h2>
-        </header>
+    <!-- ======= Skills  ======= -->
+    <div class="skills container">
 
-        <div class="cases">
-          <article class="case case--wide reveal">
-            <p class="case__n">01</p>
-            <h3>A bring-up platform the whole company runs on</h3>
-            <div class="ba">
-              <p><span>Before</span>One script, one thread, one serial dongle. Each new tool rebuilt the path to the chip.</p>
-              <p><span>After</span>A layered stack: an installable Python hardware-manager library, USB to our own dual-core ARM board running FreeRTOS, C++ firmware and C drivers, then SPI and I2C into the chip. Two chip families and four silicon revisions have gone through it.</p>
+      <div class="section-title">
+        <h2>Skills</h2>
+      </div>
+
+      <div class="row skills-content">
+
+        <div class="col-lg-6">
+
+          <div class="progress">
+            <span class="skill">Python <i class="val">90%</i></span>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+              </div>
             </div>
-            <ul class="chips"><li>Architecture</li><li>Python</li><li>C / C++</li><li>ARM Cortex-M</li><li>FreeRTOS</li><li>USB · SPI · I2C</li></ul>
-          </article>
+          </div>
 
-          <article class="case reveal">
-            <p class="case__n">02</p>
-            <h3>Structural test, brought in-house</h3>
-            <div class="ba">
-              <p><span>Before</span>Parts went to an external test house, and every revision waited on the turnaround.</p>
-              <p><span>After</span>A bit-banged scan interface in C and ARM assembly, toggling GPIO registers directly, validates on-chip flops on our own bench.</p>
+          <div class="progress">
+            <span class="skill">C/C++ <i class="val">85%</i></span>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+              </div>
             </div>
-            <ul class="chips"><li>Scan / DFT</li><li>ARM assembly</li><li>GPIO bit-banging</li></ul>
-          </article>
+          </div>
 
-          <article class="case reveal">
-            <p class="case__n">03</p>
-            <h3>Testing that runs itself</h3>
-            <div class="ba">
-              <p><span>Before</span>Technicians ran scripts by hand and post-processed results in spreadsheets.</p>
-              <p><span>After</span>An automated suite: safe autonomous power-up, test grouping at run time, generated reports, one live dashboard. Regression, reliability and stability campaigns run unattended overnight.</p>
+          <div class="progress">
+            <span class="skill">Java <i class="val">70%</i></span>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+              </div>
             </div>
-            <ul class="chips"><li>Test automation</li><li>pytest</li><li>Dashboards</li><li>CI</li></ul>
-          </article>
+          </div>
+          <div class="progress">
+            <span class="skill">Bash/Shell <i class="val">80%</i></span>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+              </div>
+            </div>
+          </div>
 
-          <article class="case reveal">
-            <p class="case__n">04</p>
-            <h3>A debug tool people chose</h3>
-            <p class="case__p">About 12 engineers on other teams dropped their own scripts and spreadsheets for a chip-debug tool built on the platform.</p>
-            <ul class="chips"><li>Internal tools</li><li>Adoption</li></ul>
-          </article>
+          <div class="progress">
+            <span class="skill">ROS<i class="val">65%</i></span>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+              </div>
+            </div>
+          </div>
 
-          <article class="case reveal">
-            <p class="case__n">05</p>
-            <h3>Two teams, one roadmap</h3>
-            <p class="case__p">I made the case for a platform team, then hired all four engineers on it. I also ran a five-person external firmware contractor team: I wrote the API specs and implementation plans they built to, and owned the schedule and integration testing. They finished two weeks early and under budget.</p>
-            <ul class="chips"><li>Hiring</li><li>Specs</li><li>Vendor management</li></ul>
-          </article>
+          <div class="progress">
+            <span class="skill">Solidworks/Onshape <i class="val">90%</i></span>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+              </div>
+            </div>
+          </div>
+
         </div>
 
-        <div class="how reveal">
-          <p class="kicker kicker--sm">How I work</p>
-          <ol class="how__list">
-            <li><h3>Contracts first</h3><p>I write the API specs and implementation plans that engineers, contractors and AI models build to, then I own the integration.</p></li>
-            <li><h3>AI-native since 2024</h3><p>My team has shipped with an AI-assisted workflow in production since 2024. I own the architecture, the verification, and whether it works on the bench.</p></li>
-            <li><h3>Unattended is the bar</h3><p>A test that needs someone watching it is not finished. The target is a campaign that runs overnight and writes its own report.</p></li>
-          </ol>
+        <div class="col-lg-6">
+          <div class="progress">
+            <span class="skill">C#<i class="val">70%</i></span>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+              </div>
+            </div>
+          </div>
+
+          <div class="progress">
+            <span class="skill">MATLAB/Simulink<i class="val">60%</i></span>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+              </div>
+            </div>
+          </div>
+
+          <div class="progress">
+            <span class="skill">Linux<i class="val">90%</i></span>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+              </div>
+            </div>
+          </div>
+
+          <div class="progress">
+            <span class="skill">HTML/CSS<i class="val">85%</i></span>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+              </div>
+            </div>
+          </div>
+
+          <div class="progress">
+            <span class="skill">Lua<i class="val">55%</i></span>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+              </div>
+            </div>
+          </div>
+
+          <div class="progress">
+            <span class="skill">Electrical Prototyping<i class="val">90%</i></span>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div><!-- End Skills -->
+
+    <!-- ======= Interests ======= -->
+    <div class="interests container">
+
+      <div class="section-title">
+        <h2>Interests</h2>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-3 col-md-4">
+          <div class="icon-box">
+            <i class="ri-robot-fill" style="color: #ffbb2c;"></i>
+            <h3>Robotics</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
+          <div class="icon-box">
+            <i class="ri-bar-chart-box-line" style="color: #5578ff;"></i>
+            <h3>Control Systems</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
+          <div class="icon-box">
+            <i class="ri-computer-line" style="color: #e80368;"></i>
+            <h3>GUI's</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4 mt-lg-0">
+          <div class="icon-box">
+            <i class="ri-stack-line" style="color: #e361ff;"></i>
+            <h3>Embedded Systems</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4">
+          <div class="icon-box">
+            <i class="ri-camera-3-line" style="color: #47aeff;"></i>
+            <h3>Computer Vision </h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4">
+          <div class="icon-box">
+            <i class="ri-android-line" style="color: #ffa76e;"></i>
+            <h3>Mobile Development</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4">
+          <div class="icon-box">
+            <i class="ri-terminal-box-line" style="color: #11dbcf;"></i>
+            <h3>Web Development</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4">
+          <div class="icon-box">
+            <i class="ri-palette-line" style="color: #4233ff;"></i>
+            <h3>UX/UI</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4">
+          <div class="icon-box">
+            <i class="ri-cpu-line" style="color: #b2904f;"></i>
+            <h3>Electronics</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4">
+          <div class="icon-box">
+            <i class="ri-printer-cloud-line" style="color: #b20969;"></i>
+            <h3>3D-Printing</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4">
+          <div class="icon-box">
+            <i class="ri-base-station-line" style="color: #ff5828;"></i>
+            <h3>IOT Devices</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4">
+          <div class="icon-box">
+            <i class="ri-car-line" style="color: #29cc61;"></i>
+            <h3>UAV's/AGV's</h3>
+          </div>
         </div>
       </div>
-    </section>
+    </div><!-- End Interests -->
+  </section><!-- End About Section -->
 
-    <!-- ============ EXPERIENCE ============ -->
-    <section class="sec" id="experience">
-      <div class="wrap">
-        <header class="sec__head reveal">
-          <p class="kicker"><span>03</span> Experience</p>
-          <h2>Chips now. Robots before. Hardware the whole way.</h2>
-        </header>
+  <!-- ======= Resume Section ======= -->
+  <section id="resume" class="resume">
+    <div class="container">
 
-        <ol class="timeline">
-          <li class="job reveal">
-            <div class="job__when">2024 · now</div>
-            <div class="job__body">
-              <h3>Avicena <span>Sunnyvale, CA · optical interconnect</span></h3>
-              <p class="job__role">Senior Software Engineer &amp; Team Lead <i>Feb 2025 to present</i><br>Software Engineer <i>Feb 2024 to Feb 2025</i></p>
+      <div class="section-title">
+        <h2>Resume</h2>
+        <p>Check My Resume</p>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-6">
+          <h3 class="resume-title">Summary</h3>
+          <div class="resume-item pb-0">
+            <h4>Nnamdi Monwe</h4>
+            <p><em>Innovative and deadline-driven Computer Science student with a passion for learning and contributing
+                in any collaborative environment. I am equipped with over three years of leadership experience managing
+                a small team of students to develop various robotics platforms.</em>
+            </p>
+            <p>
               <ul>
-                <li>Designed the chip bring-up and validation platform used for every new silicon revision.</li>
-                <li>Brought structural test in-house with a bit-banged scan interface.</li>
-                <li>Moved silicon test from hand-run scripts to an automated suite and an unattended lab.</li>
-                <li>Hired and lead the four-person team that owns the platform end to end.</li>
+                <li>Detroit, MI</li>
               </ul>
-            </div>
-          </li>
-          <li class="job reveal">
-            <div class="job__when">2022 · 2023</div>
-            <div class="job__body">
-              <h3>Vimaan Robotics <span>San Jose, CA · warehouse automation</span></h3>
-              <p class="job__role">Robotics Navigation Engineer <i>Sep 2023 to Dec 2023</i><br>Robotics Firmware Engineer <i>Jun 2022 to Nov 2023</i></p>
-              <ul>
-                <li>Wrote the ROS package for robot localization, fusing ArUco tag detection with lidar odometry.</li>
-                <li>Real-time z-translation correction driven by time-of-flight sensor readings.</li>
-                <li>Brought CAN ultrasonic sensors into ROS on one of the platforms.</li>
-                <li>A Wi-Fi re-authentication service that kept a fleet of 120 machines connected, and an automated ROS test suite with report generation.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="job reveal">
-            <div class="job__when">2021</div>
-            <div class="job__body">
-              <h3>Red Leader Technologies <span>Mountain View, CA · lidar</span></h3>
-              <p class="job__role">Hardware Engineering Intern <i>May 2021 to Aug 2021</i></p>
-              <ul>
-                <li>Moved FFT signal processing to CUDA (25 ms compute) and point-cloud visualization to the GPU (3.4 to 16 FPS).</li>
-              </ul>
-            </div>
-          </li>
-          <li class="job job--edu reveal">
-            <div class="job__when">Education</div>
-            <div class="job__body">
-              <h3>B.S. Computer Science <span>Wayne State University · 2022</span></h3>
-              <h3>Technical Diploma, Electromechanical Engineering <span>George Brown College, Toronto · 2018</span></h3>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
+            </p>
+          </div>
 
-    <!-- ============ ROOTS ============ -->
-    <section class="sec sec--alt" id="roots">
-      <div class="wrap">
-        <header class="sec__head reveal">
-          <p class="kicker"><span>04</span> Robotics roots</p>
-          <h2>I learned hardware by building robots that had to drive.</h2>
-          <p class="sec__sub">I founded the Wayne Robotics Club and ran it from 2018 to 2022. The club's rover took fourth place in design at the 2022 Intelligent Ground Vehicle Competition.</p>
-        </header>
-
-        <div class="bento">
-          <figure class="tile tile--hero reveal">
-            <div class="tile__media"><img src="media/joy.jpg" alt="Nnamdi standing next to Project Joy, an autonomous ground vehicle with an aluminium frame, in the robotics lab" width="1400" height="1266"></div>
-            <figcaption><b>Project Joy</b> Autonomous ground vehicle, two generations. Chassis and drivetrain, wiring harness, device drivers, lidar and stereo perception, vision-based SLAM, path planning, operator GUI and the ROS pipeline. The drivetrain came from two hoverboards: hub motors, modified controller boards, a ROS node and a PID loop tuned until it stopped being jerky.</figcaption>
-          </figure>
-          <figure class="tile reveal">
-            <div class="tile__media"><video muted loop playsinline preload="none" poster="media/joy-run-poster.jpg" data-src="media/joy-run.mp4" aria-label="Video: Project Joy driving autonomously across a grass field"></video></div>
-            <figcaption><b>Joy in the field</b> Autonomous run on grass.</figcaption>
-          </figure>
-          <figure class="tile reveal">
-            <div class="tile__media"><video muted loop playsinline preload="none" poster="media/barrel-poster.jpg" data-src="media/barrel.mp4" aria-label="Video: barrel detection software highlighting a construction barrel in camera footage"></video></div>
-            <figcaption><b>Barrel detection</b> Vision software for the course obstacles.</figcaption>
-          </figure>
-          <figure class="tile reveal">
-            <div class="tile__media"><video muted loop playsinline preload="none" poster="media/autodraw-poster.jpg" data-src="media/autodraw.mp4" aria-label="Video: the AutoDraw pen plotter drawing on paper"></video></div>
-            <figcaption><b>AutoDraw</b> Pen plotter with auto-feed and over-the-air firmware updates.</figcaption>
-          </figure>
-          <figure class="tile reveal">
-            <div class="tile__media"><img src="media/gimbal.jpg" alt="A three-axis camera gimbal on a workbench" loading="lazy" width="1200" height="900"></div>
-            <figcaption><b>3-axis gimbal</b> Three brushless motors closed around a Bosch BNO055 IMU.</figcaption>
-          </figure>
-          <figure class="tile tile--wide reveal">
-            <div class="tile__media"><video muted loop playsinline preload="none" poster="media/cheapsat-poster.jpg" data-src="media/cheapsat.mp4" aria-label="Video: the CheapSat mission operations dashboard showing telemetry"></video></div>
-            <figcaption><b>CheapSat</b> Mission-ops dashboard for a CubeSat prototype.</figcaption>
-          </figure>
-          <figure class="tile reveal">
-            <div class="tile__media tile__media--top"><img src="media/exo.jpg" alt="A pneumatic upper-body exoskeleton prototype being worn" loading="lazy" width="720" height="687"></div>
-            <figcaption><b>Pneumatic exoskeleton</b> Undergraduate research prototype at Wayne State.</figcaption>
-          </figure>
-          <figure class="tile reveal">
-            <div class="tile__media"><img src="media/teststand.jpg" alt="An aluminium test stand built for the exoskeleton project" loading="lazy" width="1200" height="900"></div>
-            <figcaption><b>Exoskeleton test stand</b> Built while assisting a grad student with the project.</figcaption>
-          </figure>
+          <h3 class="resume-title">Education</h3>
+          <div class="resume-item">
+            <h4>Bachelor of Science in Computer Science</h4>
+            <h5>2018 - 2022</h5>
+            <p><em>Wayne State University, Detroit, MI, USA</em></p>
+            <p>I am currently in the process of acquiring my Bachelors Degree in Computer Science. The Degree has taught
+              me the foundations of designing and engineering clean, adaptable, and scalable software. </p>
+          </div>
+          <div class="resume-item">
+            <h4>Technical Diploma in Electromechanical Engineering</h4>
+            <h5>2016 - 2018</h5>
+            <p><em>George Brown College, Toronto, ON, Canada</em></p>
+            <p> Completed my Technical Diploma in Electromechanical Engineering where I learned the importance of
+              detail-oriented work. My coursework had an emphasis on the practical fundamentals of designing and
+              fabricating
+              electrical circuits.
+            </p>
+          </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ============ SKILLS ============ -->
-    <section class="sec" id="skills">
-      <div class="wrap">
-        <header class="sec__head reveal">
-          <p class="kicker"><span>05</span> Toolbox</p>
-          <h2>What I reach for.</h2>
-        </header>
-        <div class="skills reveal">
-          <div><h3>Silicon validation</h3><p>Post-silicon bring-up, structural test and scan, characterization, regression and reliability campaigns, link-health studies.</p></div>
-          <div><h3>Platform</h3><p>Python control planes and hardware-manager APIs, custom ARM MCU boards, C and C++ firmware, C drivers, FreeRTOS, SPI, I2C, UART, USB, CAN.</p></div>
-          <div><h3>Infrastructure</h3><p>pytest and test automation, CI and binary distribution, live dashboards, Linux, Docker, Git.</p></div>
-          <div><h3>Hardware</h3><p>Board bring-up, KiCad, 3D-printed test fixtures, BLDC motors, PID tuning, IMU integration, ROS, OpenCV, CUDA.</p></div>
-          <div><h3>Leading</h3><p>Hiring, API specs and implementation plans, contractor and vendor management, AI-assisted engineering workflows.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section class="sec contact" id="contact">
-      <div class="wrap contact__in reveal">
-        <img class="contact__pic" src="media/portrait.jpg" alt="Portrait of Nnamdi Monwe" loading="lazy" width="600" height="680">
-        <div>
-          <p class="kicker"><span>06</span> Contact</p>
-          <h2>Got silicon that has to work the first time it powers up?</h2>
-          <p class="sec__sub">I'm in the San Francisco Bay Area. LinkedIn is the fastest way to reach me.</p>
-          <div class="cta">
-            <a class="btn btn--solid" href="https://www.linkedin.com/in/nnamdimonwe" target="_blank" rel="noopener">Message me on LinkedIn <span aria-hidden="true">↗</span></a>
-            <a class="btn" href="https://github.com/Mr-Monwe" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <div class="col-lg-6">
+          <h3 class="resume-title">Experience</h3>
+          <div class="resume-item">
+            <h4>Hardware Engineering Intern</h4>
+            <h5>May. 2021 - Aug. 2021</h5>
+            <p><em>Intern at Red Leader Technologies (LiDAR Startup)</em></p>
+            <p>
+              <ul>
+                <li>Used CUDA to convert FFT based signal processing module to run on a GPU and decrease computation
+                  time to 25ms.</li>
+                <li>Sped up python based point cloud visualization software from 3.4 FPS to 16 FPS by porting
+                  computation to GPU.</li>
+                <li>Modified a support vector machine to work with proprietary file format and enable robust pedestrian
+                  classification.</li>
+                <li>Created a tool to automate stitching LiDAR output frames together and compress them into a ROS Bag
+                  file.</li>
+              </ul>
+            </p>
+          </div>
+          <div class="resume-item">
+            <h4>President WSU Robotics</h4>
+            <h5>Oct. 2018 - Present</h5>
+            <p><em>President of University's Robotics Club (Wayne State University)</em></p>
+            <p>
+              <ul>
+                <li>Co-ordinated work assignments, code reviews, and design reviews to successfully complete 4
+                  autonomous vehicle projects.</li>
+                <li>Assembled multiple prototype wiring harnesses to achieve safe and stable operation of critical robot
+                  sensors.</li>
+                <li>Implemented vision based SLAM and advanced path planning algorithms to achieve intelligent real time
+                  control of robot.</li>
+                <li>Designed and machined drive-train and chassis components out of 6061-grade aluminum to complete
+                  robot assembly.</li>
+                <li>Managed budgets ranging from $2,000 - $10,000 to enable successful completion of robotics
+                  projects.</li>
+              </ul>
+            </p>
+          </div>
+          <div class="resume-item">
+            <h4>Undergraduate Research Assistant</h4>
+            <h5>Jun. 2019 - Oct. 2019</h5>
+            <p><em>Undergraduate Research Assistant in Electrical Engineering Department (Wayne State University)</em>
+            </p>
+            <p>
+              <ul>
+                <li>Developed integrated embedded solutions for the fabrication of a prototype medical assistive device.
+                </li>
+                <li>Refactored existing backup control system software to increase error sampling rate by 2kHz.</li>
+                <li>Designed double sided PCB to upgrade current capacity and decrease electronics footprint by 50%.
+                </li>
+                <li>Fabricated linear actuation system using Solidworks that safely extended lifting capability to 250
+                  pounds.</li>
+              </ul>
+            </p>
           </div>
         </div>
       </div>
-    </section>
-  </main>
 
-  <footer class="foot">
-    <div class="wrap foot__in">
-      <p>© <span id="year">2026</span> Nnamdi Monwe</p>
-      <p>Hand-built: one HTML file, one stylesheet, one script. No frameworks.</p>
-      <a href="#top">Back to top ↑</a>
     </div>
-  </footer>
+  </section><!-- End Resume Section -->
 
-  <script src="site.js" defer></script>
+  <!-- ======= Portfolio Section ======= -->
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Portfolio</h2>
+        <p>My Works</p>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-12 d-flex justify-content-center">
+          <ul id="portfolio-flters">
+            <li data-filter="*" class="filter-active">All</li>
+            <li data-filter=".filter-robots">Robots</li>
+            <li data-filter=".filter-gui">GUI</li>
+            <li data-filter=".filter-computer-vision">Computer Vision</li>
+            <li data-filter=".filter-mobile">Mobile</li>
+            <li data-filter=".filter-exo">Exoskeleton</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row portfolio-container">
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-robots">
+          <div class="portfolio-wrap">
+            <img src="assets/img/portfolio/igvc.gif" class="img-fluid" alt="">
+            <div class="portfolio-info">
+              <h4>Autonomous Ground Vehicle</h4>
+              <p>Project Joy</p>
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/igvc.gif" data-gallery="portfolioGallery" class="portfolio-lightbox"
+                  title="First generation autonomous ground rover equipped with Lidar and stereo camera running over my foot."><i
+                    class="bx bx-plus"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-robots">
+          <div class="portfolio-wrap">
+            <img src="assets/img/portfolio/draw.gif" class="img-fluid" alt="">
+            <div class="portfolio-info">
+              <h4>Advanced Plotter</h4>
+              <p>Project AutoDraw</p>
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/draw.gif" data-gallery="portfolioGallery" class="portfolio-lightbox"
+                  title="Advanced pen plotter with auto feed, wireless updates and a host of other features."><i
+                    class="bx bx-plus"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-robots">
+          <div class="portfolio-wrap">
+            <img src="assets/img/portfolio/nnamdi-monwe.jpg" class="img-fluid" alt="">
+            <div class="portfolio-info">
+              <h4>Autonomous Ground Vehicle</h4>
+              <p>Project Joy</p>
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/nnamdi-monwe.jpg" data-gallery="portfolioGallery"
+                  class="portfolio-lightbox" title="Working on upgrading some hardware on our robot Joy."><i
+                    class="bx bx-plus"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-computer-vision">
+          <div class="portfolio-wrap">
+            <img src="assets/img/portfolio/barrel.gif" class="img-fluid" alt="">
+            <div class="portfolio-info">
+              <h4>Barrel Detection</h4>
+              <p>Vision Software</p>
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/barrel.gif" data-gallery="portfolioGallery" class="portfolio-lightbox"
+                  title="Using OpenCV to detect construction barrels based on their color."><i
+                    class="bx bx-plus"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-exo">
+          <div class="portfolio-wrap">
+            <img src="assets/img/portfolio/ex.gif" class="img-fluid" alt="">
+            <div class="portfolio-info">
+              <h4>Pneumatic Exoskeleton</h4>
+              <p>Project Rhino</p>
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/ex.gif" data-gallery="portfolioGallery" class="portfolio-lightbox"
+                  title="A prototype pneumatic exoskeleton for increasing upper body strength."><i
+                    class="bx bx-plus"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 portfolio-item filter-gui">
+          <div class="portfolio-wrap">
+            <img src="assets/img/portfolio/cheap.gif" class="img-fluid" alt="">
+            <div class="portfolio-info">
+              <h4>Dashboard for CubeSat Prototype</h4>
+              <p>Project CheapSat</p>
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/cheap.gif" data-gallery="portfolioGallery" class="portfolio-lightbox"
+                  title="A dashboard for displaying mission critical data from a prototype CubeSat."><i
+                    class="bx bx-plus"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-computer-vision">
+          <div class="portfolio-wrap">
+            <img src="assets/img/portfolio/gimbal.png" class="img-fluid" alt="">
+            <div class="portfolio-info">
+              <h4>Camera Gimbal</h4>
+              <p>Vision Hardware</p>
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/gimbal.png" data-gallery="portfolioGallery" class="portfolio-lightbox"
+                  title="A 3-Axis gimbal with builtin IMU for stabilizing video for computer vision."><i
+                    class="bx bx-plus"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-exo">
+          <div class="portfolio-wrap">
+            <img src="assets/img/portfolio/ex1.png" class="img-fluid" alt="">
+            <div class="portfolio-info">
+              <h4>Pneumatic Exoskeleton</h4>
+              <p>Project Rhino</p>
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/ex1.png" data-gallery="portfolioGallery" class="portfolio-lightbox"
+                  title="Dry testing the upper half of a pneumatic powered exoskeleton."><i class="bx bx-plus"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-gui">
+          <div class="portfolio-wrap">
+            <img src="assets/img/portfolio/launch.gif" class="img-fluid" alt="">
+            <div class="portfolio-info">
+              <h4>Robot GUI Launcher</h4>
+              <p>Project Veronica</p>
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/launch.gif" data-gallery="portfolioGallery" class="portfolio-lightbox"
+                  title="A GUI utility for selecting robot modes in ROS."><i class="bx bx-plus"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-exo">
+          <div class="portfolio-wrap">
+            <img src="assets/img/portfolio/arm.png" class="img-fluid" alt="">
+            <div class="portfolio-info">
+              <h4>Exoskeleton Test Stand</h4>
+              <p>Assisting Grad Student</p>
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/arm.png" data-gallery="portfolioGallery" class="portfolio-lightbox"
+                  title="A 3D-Printed test stand to help a grad student run some experiments in the Biomedical engineering department."><i
+                    class="bx bx-plus"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
+          <div class="portfolio-wrap">
+            <img src="assets/img/portfolio/rxp.png" class="img-fluid" alt="">
+            <div class="portfolio-info">
+              <h4>NFC Mobile App</h4>
+              <p>RideXP</p>
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/rxp.png" data-gallery="portfolioGallery" class="portfolio-lightbox"
+                  title="An prototype NFC enabled mobile app to help pay for public transport."><i
+                    class="bx bx-plus"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section><!-- End Portfolio Section -->
+
+  <!-- ======= Contact Section ======= -->
+  <section id="contact" class="contact">
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Contact</h2>
+        <p>Contact Me</p>
+      </div>
+
+      <div class="row mt-2">
+
+        <div class="col-md-6 d-flex align-items-stretch">
+          <div class="info-box">
+            <i class="bx bx-map"></i>
+            <h3>Location</h3>
+            <p>Detroit, Michigan, USA</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 mt-4 mt-md-0 d-flex align-items-stretch">
+          <div class="info-box">
+            <i class="bx bx-share-alt"></i>
+            <h3>Connect</h3>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/nnamdimonwe" class="linkedin" target="blank"><i
+                  class="bi bi-linkedin"></i></a>
+              <a href="https://github.com/Mr-Monwe" class="github" target="blank"><i class="bi bi-github"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section><!-- End Contact Section -->
+
+  <div class="credits">
+    Designed by <a href="https://github.com/Mr-Monwe/Mr-Mowe.github.io">Me</a>
+  </div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
 </body>
+
 </html>
